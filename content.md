@@ -1,46 +1,48 @@
 # 📰 Daily UPSC Master-Brief
 
 ## 📝 The Hindu Editorial Analysis
-* **Topic:** Health Data and Governance: Making Surveys Count
-* **Context:** The recent release of major health-linked surveys (NFHS-6, NSO 80th Round, and National Health Accounts) highlights a recurring paradox: while data highlights systemic issues, it rarely translates into immediate, targeted programmatic action.
+* **Topic:** Health Data and Policy Action
+* **Context:** The release of recent health surveys like NFHS-6, NSO 80th Round, and National Health Accounts highlights a mismatch between data availability and actionable policy implementation.
 * **Key Takeaways:** 
-  * **The Business of Disease:** Commercial healthcare markets often co-opt survey findings (e.g., rising NCDs or obesity) to promote medicalisation and sales rather than driving systemic public health interventions.
-  * **Temporal Lag:** Data collected in 2023-24 entering public discourse in mid-2026 makes it easy for administrations to dismiss findings as "old data" influenced by past disruptions.
-  * **Actionable Frameworks:** National health surveys should be systematically followed within 30–45 days by State-level action notes linking findings to specific programmes and accountable authorities.
+  * **The Business of Disease:** Commercialisation of health issues (obesity, diabetes, NCDs) often treats health surveys as market opportunities rather than a prompt for systemic public health overhaul.
+  * **Temporal Lag in Data:** A significant delay between data collection and public release (e.g., NFHS-6) dilutes its relevance for immediate policy corrections.
+  * **Need for Accountability:** Recommendations include rapid action notes following major surveys, State-level review meetings, integrated health information platforms (IHIP), and aligning budgetary allocations with ground realities.
 
-* **Topic:** Rubio’s Remarks and the Limits of Strategic Partnership
-* **Context:** U.S. Secretary of State Marco Rubio’s remarks regarding American enforcement of oil blockades and disregard for neutral shipping in the Gulf—following a U.S. strike killing Indian sailors—reveal the limits of strategic empathy.
+* **Topic:** The Human Cost of Strategic Empathy: Rubio's Remarks
+* **Context:** U.S. Secretary of State Marco Rubio’s recent comments regarding maritime security and the Strait of Hormuz incident highlight the limitations of strategic partnerships during conflicts.
 * **Key Takeaways:** 
-  * **The Human Cost of Geopolitics:** India supplies a fifth of the global maritime workforce but possesses limited leverage to ensure the safety of its seafarers flying flags of convenience.
-  * **Strategic Disconnect:** When partner state interests conflict with American strategic objectives, the U.S. invariably prioritizes itself, demonstrating the limits of close bilateral alignments like the Quad and Indo-Pacific frameworks.
+  * **Vulnerability of Seafarers:** India supplies nearly one-fifth of the global maritime workforce but lacks the strategic reach to protect thousands of its citizens serving on foreign-flagged vessels.
+  * **Limits of Strategic Partnerships:** When partner states' interests conflict with American strategic objectives, the U.S. prioritises its own security framework, underscoring the need for India to maintain independent, principled multilateral stances.
 
 ---
 
 ## 🏛️ Polity & Governance
-* **Current Issue:** Supreme Court Intervention on Bail for UAPA and Cyberfraud Cases
+* **Current Issue:** Supreme Court Judgment on Unpaid Domestic Work (Shishupal vs Surjeet)
 * **Main Points:** 
-  * The Supreme Court sought a reply from Delhi Police on bail pleas of two 'Indian Mujahideen operatives' incarcerated for 12 years, applying the *K.A. Najeeb* precedent regarding prolonged incarceration.
-  * In a separate case, the CJI-led Bench denied bail to a cyberfraud accused, terming cybercriminals "parasites" and calling for sterner handling of multi-State crimes.
-  * L-G of Delhi ordered a citywide audit of schools to ensure strict compliance with the **POCSO Act**, mandating dedicated Child Protection Committees.
+  * The SC recognised the economic value of a homemaker's labour, adding a notional monthly floor value to motor accident compensation claims.
+  * Highlights that unpaid domestic work must not be discounted simply because it is performed by women, impacting future compensation calculations and labour economics.
+
+* **Current Issue:** L-G Orders Citywide Audit of Schools for POCSO Compliance
+* **Main Points:** 
+  * Delhi L-G ordered a comprehensive audit of schools to ensure strict adherence to POCSO Act provisions and mandated dedicated Child Protection Committees in all educational institutions.
 
 ---
 
 ## 🌍 Geography & Environment
-* **Current Issue:** Transboundary Water Dynamics: Bangladesh’s New Padma Barrage
-* **Main Points:**
-  * Bangladesh has signed off on the new **Padma barrage** project to control the Ganga river flow and abate seasonal water scarcity, a project expected to cost over Tk 50,443 crore.
-  * The barrage will lie 180 km downstream of India's Farakka barrage, raising critical questions regarding transboundary water sharing, sediment flow into the Sundarbans, and regional ecological impacts under the upcoming expiration of the 1996 Ganga Water Treaty.
+* **Current Issue:** Bangladesh's New Padma Barrage Project
+* **Main Points:** 
+  * Bangladesh has initiated plans for the ₹50,443 crore 2.1-km-long Padma barrage to control the Ganga river flow and mitigate seasonal water scarcity.
+  * Raises critical environmental and geopolitical concerns regarding transboundary water management, reduction of downstream silt flow, and potential exacerbation of ecological stress in the Sundarbans.
 
 ---
 
 ## 🌐 International Relations (IR)
-* **Current Issue:** India-U.S. Relations, West Asia Peace Framework, and India-U.K. CETA
-* **Main Points:**
-  * PM Modi raised the safety of Indian seafarers with U.S. President Donald Trump at the G7 Summit following the killing of Indian sailors in a U.S. strike near the Strait of Hormuz.
-  * A 14-point Iran-U.S. framework deal was published, aiming to restore pre-war shipping volumes in the Strait of Hormuz and provide financial/sanctions relief.
-  * India and the United Kingdom announced **July 15** as the implementation date for the Comprehensive Economic and Trade Agreement (CETA) alongside the Social Security Agreement (DCC).
+* **Current Issue:** India-U.S. Relations & Iran-U.S. Framework Deal
+* **Main Points:** 
+  * Prime Minister Narendra Modi raised the safety of Indian seafarers with U.S. President Donald Trump on the sidelines of the G7 Summit, following recent incidents near the Strait of Hormuz.
+  * A 14-point U.S.-Iran framework agreement aims to lift sanctions on Iranian crude and unfreeze assets in exchange for nuclear compliance and reopening the Strait of Hormuz to pre-war shipping volumes.
 
 ---
 
 ## 🏏 Sports & Miscellaneous
-* **Highlight:** India’s stellar performances at the **T20 World Cup** in England, alongside the ICC confirmation of Deepti Sharma's record-breaking bowling spell (5/10 against Pakistan) making her the highest wicket-taker in T20Is.
+* **Highlight:** India's impressive performance at the ongoing World Cup and badminton tournaments, alongside records broken in national aquatics (Srihari Nataraj breaking the 50m backstroke record).
