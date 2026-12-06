@@ -1,46 +1,34 @@
 # 📰 Daily UPSC Master-Brief
 
 ## 📝 The Hindu Editorial Analysis
-* **Topic:** Health Data and Policy Action (Based on NFHS-6 and Health Surveys)
-* **Context:** The release of major health-linked surveys (NFHS-6, NSO 80th Round, National Health Accounts) highlights persistent structural health challenges while posing questions on translating data to immediate policy action.
-* **Key Takeaways:** 
-  * **Lag in Data Utilization:** Data collection often lags behind public debate, leading to dismissal of critical findings as "old data" by policymakers.
-  * **Need for Action Notes:** Every major survey should be followed within 30-45 days by a national/state-level action note linked to specific, accountable programmes.
-  * **Fiscal Integration:** Health data findings (such as rising NCDs or high out-of-pocket expenditure) must directly influence budgetary allocations and primary care improvements.
-
-* **Topic:** The Limits of Strategic Empathy: Rubio’s Remarks & The Middle East Crisis
-* **Context:** Recent U.S. statements regarding maritime security in the Strait of Hormuz following strikes on neutral civilian vessels highlight the friction between partner-state interests and U.S. strategic objectives.
-* **Key Takeaways:** 
-  * **Vulnerability of Maritime Workforces:** India supplies a fifth of the global maritime workforce but has limited means to protect its seafarers serving under flags of convenience.
-  * **Great-Power Realities:** Strategic partnerships have limits; when national interests conflict with American strategic objectives, the U.S. prioritizes its own sovereignty and operational directives.
-
----
+* **Topic:** Health Data and Policy Action (Based on NFHS-6 and related health surveys)
+* **Context:** The release of comprehensive health-linked surveys (NFHS-6, NSO 80th Round, and National Health Accounts) highlights systemic data gaps and the need to bridge the chasm between statistics and programmatic execution.
+* **Key Takeaways:** * **The Business of Disease:** Surveys often fuel commercial prospects (weight loss, diagnostics) rather than provoking robust policy corrections for chronic issues like anaemia or out-of-pocket health expenditure.
+  * **Temporal Lag:** Data collected in 2023-24 entering public discourse in mid-2026 reduces its effectiveness as a compass for governance.
+  * **Action-Oriented Reforms:** National health surveys should be followed by 30-to-45-day action notes, State-level review sessions, and integrated health information platforms (IHIP) to ensure fiscal and programmatic accountability.
 
 ## 🏛️ Polity & Governance
-* **Current Issue:** Supreme Court Judgment on Unpaid Domestic Labour (Shishupal vs Surjeet)
-* **Main Points:** 
-  * The apex court ruled that the economic value of a homemaker's work cannot be discounted simply because it is unpaid.
-  * It established a notional economic value baseline with periodic hikes, correcting decades of economic erasure of women's domestic labour in motor accident claims (MACT).
-
----
+* **Current Issue:** Supreme Court Judgment on Unpaid Domestic Work (Shishupal vs Surjeet)
+* **Main Points:** * The Apex Court assigned an economic value to unpaid domestic work performed by a homemaker, revising compensation under the Motor Accident Claims Tribunal (MACT).
+  * Recognizes that the economic value of a homemaker's work cannot be discounted simply because it is unpaid or performed by women, helping address decades of economic erasure and undervaluation of female labour.
 
 ## 🌍 Geography & Environment
-* **Current Issue:** Transboundary Water Dynamics: Dhaka's New Padma Barrage
+* **Current Issue:** Bangladesh's New Padma Barrage Project
 * **Main Points:**
-  * Bangladesh has signed off on the new Padma barrage project to control the Ganga river flow and abate seasonal water scarcity.
-  * Experts warn that large barrages alter river ecology, reduce groundwater recharge, increase salinity, and affect downstream ecosystems like the Sundarbans, highlighting the need for decentralized check-dams instead of single large structures.
-
----
+  * Bangladesh has signed off on the 2.1-km-long Padma barrage project to control the Ganga river flow and abate seasonal water scarcity, estimated to cost Tk 50,443 crore.
+  * Located downstream of India's Farakka barrage, the project raises concerns regarding cross-border water sharing dynamics, sediment flow disruptions, and ecological impacts on the Sundarbans.
 
 ## 🌐 International Relations (IR)
-* **Current Issue:** India-Russia Logistics Support Agreement (RELOS) & India-UK CETA Update
+* **Current Issue:** PM Modi meets U.S. President Trump at G7 Summit (Evian, France)
 * **Main Points:**
-  * **RELOS Operationalized:** Clarified as a standard foundational military logistics agreement providing reciprocal use of bases/ports for joint exercises and humanitarian assistance, without permanent troop stationing provisions.
-  * **India-UK CETA Implementation:** Announced July 15, 2026, as the implementation date following resolution of steel import duty differences, alongside the Social Security Agreement.
+  * Discussions focused on the safety of Indian seafarers following attacks in the Strait of Hormuz, maritime trade security, and keeping trade routes open.
+  * U.S. President Trump stated that the U.S. and India are "very close" to finalising a trade agreement, despite existing delays.
+  * Concurrently, a 14-point framework deal between the U.S. and Iran was unveiled to ease tensions and lift regional maritime sanctions.
 
----
+## 🌐 International Relations (IR) - Part 2
+* **Current Issue:** India-UK Comprehensive Economic and Trade Agreement (CETA)
+* **Main Points:**
+  * India and the UK announced **July 15, 2026** as the implementation date for the CETA trade deal following the resolution of recent differences over steel import tariffs.
 
 ## 🏏 Sports & Miscellaneous
-* **Highlight:** 
-  * **FIFA World Cup 2026:** Lionel Messi scored a dazzling hat-trick for Argentina against Algeria, equalling Miroslav Klose’s all-time record of 16 World Cup goals.
-  * **Hockey Milestone:** Manpreet Singh became India’s most-capped hockey player with his 413th appearance during the FIH Pro League match against Germany.
+* **Highlight:** Lionel Messi scored a brilliant hat-trick against Algeria in Argentina's 3-0 World Cup win, equaling Miroslav Klose’s all-time record of **16 goals at World Cups** and becoming the first player to feature in six World Cup tournaments.
