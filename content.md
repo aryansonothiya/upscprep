@@ -2,35 +2,29 @@
 
 ## 📝 The Hindu Editorial Analysis
 * **Topic:** Health Data and Policy Action (Based on NFHS-6 and related health surveys)
-* **Context:** The release of comprehensive health-linked surveys such as NFHS-6 often leads to ritualistic discussions rather than immediate policy corrections and accountability.
-* **Key Takeaways:** 
-  * **Lag in Data:** Data collected during 2023-24 entering public debate in mid-2026 makes it susceptible to being dismissed as "old data" by policymakers.
-  * **Need for Action-Oriented Approach:** Every major national health survey should be followed within 30-45 days by a national/State-level action note jointly prepared by the government and independent academic institutions.
-  * **Integration of Systems:** Integrating IHIP, HMIS, and survey data is vital to prevent fragmented data from producing fragmented policies.
-
-* **Topic:** The Limits of Strategic Empathy: Rubio's Remarks and the India-U.S. Relationship
-* **Context:** U.S. Secretary of State Marco Rubio’s recent remarks regarding American blockade violations and illicit transport of Iranian oil highlighted the friction between U.S. strategic objectives and partner interests.
-* **Key Takeaways:** 
-  * **Vulnerability of Indian Seafarers:** India supplies roughly a fifth of the global maritime workforce but possesses limited means of ensuring the safety of its seafarers in conflict zones like the Strait of Hormuz.
-  * **Limits of Strategic Partnerships:** When the interests of partner states conflict with American strategic objectives, the U.S. invariably prioritizes its own geopolitical goals.
+* **Context:** The release of comprehensive health surveys (NFHS-6, NSO 80th Round, National Health Accounts) highlights persistent structural health challenges in India, raising questions about whether data effectively triggers policy action or merely remains statistical documentation.
+* **Key Takeaways:** * **The Business of Disease:** Rise in Non-Communicable Diseases (NCDs) like obesity and diabetes are often weaponized by markets to promote commercial wellness products rather than fostering institutional preventive healthcare.
+  * **Policy-Action Lag:** A massive time lag between data collection (e.g., NFHS-6 data from 2023-24 released in mid-2026) and public debate allows political systems to dismiss findings as "old data."
+  * **Way Forward:** Mandatory 30-to-45-day action notes post-survey, decentralized State-level health reviews, and integrated health informatics platforms (HMIS, IHIP) are essential to bridge the data-policy gap.
 
 ## 🏛️ Polity & Governance
-* **Current Issue:** Supreme Court Judgment on Unpaid Domestic Work (Shishupal vs Surjeet case)
+* **Current Issue:** L-G Orders Citywide Audit of Schools for POCSO Compliance in Delhi
 * **Main Points:** 
-  * The Supreme Court gave an economic value to unpaid domestic work by a homemaker, noting that it cannot be discounted simply because it is unpaid.
-  * The ruling serves as a vital corrective to decades of economic erasure of women's domestic labour in motor accident claims and compensation calculations.
+  * Lieutenant-Governor Taranjit Singh Sandhu ordered a comprehensive citywide audit to check school compliance with the Protection of Children from Sexual Offences (POCSO) Act.
+  * Authorities mandated the creation of dedicated Child Protection Committees in every school, zero-tolerance policies toward child harassment, and increased police visibility near student hubs.
 
 ## 🌍 Geography & Environment
-* **Current Issue:** Bangladesh's New Padma Barrage Project
+* **Current Issue:** Bangladesh's New Padma Barrage Project & Water Security Concerns
 * **Main Points:**
-  * Bangladesh has signed off on the 2.1-km-long Padma barrage project to control the Ganga river and abate seasonal water scarcity.
-  * The project, estimated to cost Tk 50,443 crore, highlights ongoing transboundary water management issues and the downstream ecological effects of large upstream structures like India's Farakka barrage.
+  * Bangladesh has signed off on the multi-billion-dollar Padma barrage project on the Ganga to mitigate seasonal water scarcity and regulate river flow.
+  * The project brings into focus transboundary river governance issues, ecological impacts on the Sundarbans mangrove ecosystem, and sediment accumulation dynamics akin to debates around India's Farakka Barrage.
 
 ## 🌐 International Relations (IR)
-* **Current Issue:** PM Modi Meets U.S. President Donald Trump at G7 Summit
+* **Current Issue:** PM Modi Meets U.S. President Trump at G7 Summit; Iran-U.S. Framework Deal
 * **Main Points:**
-  * PM Modi raised the safety of Indian seafarers following the killing of three Indian sailors in a U.S. strike near the coast of Oman.
-  * Both leaders emphasized the importance of keeping the Strait of Hormuz open for global energy security and noted that the U.S. and India are "very close" to finalizing a trade agreement.
+  * Prime Minister Narendra Modi raised the safety of Indian seafarers with U.S. President Donald Trump on the sidelines of the G7 Summit in Evian, France, following recent maritime incidents near the Strait of Hormuz.
+  * Trump praised bilateral ties, noting that the U.S. and India are "very close" to a finalized trade agreement.
+  * Concurrently, a 14-point Iran-U.S. framework deal was outlined in Geneva, promising the lifting of maritime blockades, unfreezing of assets, and resumption of Iranian oil exports in exchange for nuclear compliance.
 
 ## 🏏 Sports & Miscellaneous
-* **Highlight:** Lionel Messi scored a dazzling hat-trick for Argentina against Algeria at the FIFA World Cup, equaling Miroslav Klose’s all-time record of 16 goals at World Cups and becoming the first player to feature in six World Cup tournaments.
+* **Highlight:** Lionel Messi equaled Miroslav Klose's record of 16 goals at World Cups by scoring a stunning hat-trick against Algeria, while Indian swimmer Srihari Nataraj broke his own national record in the men's 50m backstroke at the National Aquatics.
