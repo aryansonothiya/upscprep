@@ -1,33 +1,30 @@
 # 📰 Daily UPSC Master-Brief
 
 ## 📝 The Hindu Editorial Analysis
-* **Topic:** Health Data and Governance (Ref: *Health data must drive action, not just headlines* by Chandrakant Lahariya)
-* **Context:** The release of recent health-linked surveys (NFHS-6, NSO 80th Round, and National Health Accounts) highlights systemic data gaps and the failure to convert data into timely programmatic action.
+* **Topic:** Health Data and Policy Action (Based on NFHS-6 and NSO Reports)
+* **Context:** The release of comprehensive health-linked surveys (NFHS-6, NSO 80th Round, National Health Accounts) highlights systemic gaps between health data collection and programmatic policy action.
 * **Key Takeaways:** 
-  * **The Business of Disease:** Surveys often fuel private market opportunities (obesity, diabetes, non-communicable diseases) without triggering robust public health policy corrections.
-  * **Temporal Problem:** A significant lag exists between data collection and public release, allowing policymakers to dismiss findings as "old data."
-  * **Policy Recommendations:** Major national health surveys should be followed by State-level action notes within 30-45 days, integrating HMIS, IHIP, and survey data to align public expenditure with emerging health trends.
+  * **The Business of Disease:** Commercialisation of health metrics often turns public health findings into market prospects (e.g., rising NCDs driving weight-loss and diagnostic markets) rather than triggering robust policy correction.
+  * **Temporal Lag:** A significant delay between data collection (2023-24) and public debate (2026) renders data less of a compass and more of a political weapon.
+  * **Policy Recommendations:** Major surveys must be followed within 30-45 days by State-level action notes, integrated health information platforms (IHIP), and budgetary linkages to address public health gaps effectively.
 
 ## 🏛️ Polity & Governance
-* **Current Issue:** Supreme Court Orders on POCSO and UAPA Incarceration
+* **Current Issue:** Supreme Court Directive on POCSO Compliance and Slum Rehabilitation
 * **Main Points:** 
-  * **School Audit:** Delhi L-G ordered a comprehensive citywide school audit for POCSO Act compliance, mandating dedicated Child Protection Committees and a zero-tolerance approach to child harassment.
-  * **Bail Jurisprudence & UAPA:** The Supreme Court noted that the *K.A. Najeeb* precedent (allowing bail for prolonged incarceration despite stringent UAPA curbs) applies with full force, directing police responses in pending terror-linked bail pleas.
+  * L-G of Delhi has ordered a comprehensive citywide audit of schools to ensure strict compliance with the **POCSO Act**, mandating dedicated Child Protection Committees and a zero-tolerance approach toward harassment.
+  * The Delhi government announced five clusters under the new **Slum and JJ Cluster Rehabilitation and Relocation Policy, 2026**, aiming to provide dignified housing and basic infrastructure.
 
 ## 🌍 Geography & Environment
-* **Current Issue:** Transboundary Waters and Infrastructure (Padma Barrage)
+* **Current Issue:** Transboundary Water Dynamics and the Padma Barrage
 * **Main Points:**
-  * **Bangladesh's Padma Barrage:** Bangladesh signed off on building the Padma Barrage to store water and abate seasonal water scarcity, though concerns persist over ecological impacts on the Sundarbans and downstream flows from the Farakka Barrage.
-  * **Monsoon & Ground Water:** India's water security strategies under the Jal Jeevan Mission and SBM highlight the necessity of integrating rainwater harvesting, wastewater reuse, and catchment conservation to combat depleting aquifers.
+  * Bangladesh has signed off on the new **Padma Barrage project** to control the Ganga river flow and abate seasonal water scarcity, a move expected to store 2,900 million cubic meters of water.
+  * Concerns persist regarding the ecological impacts of mega-barrages, reduction in groundwater recharge, sediment starvation in the Sundarbans, and the impending expiration of the 1996 Ganges Water Treaty in December 2026.
 
 ## 🌐 International Relations (IR)
-* **Current Issue:** PM Modi's G7 Meeting and U.S.-Iran Framework Deal
+* **Current Issue:** U.S.-Iran Framework Deal and Strait of Hormuz Security
 * **Main Points:**
-  * **Safety of Indian Seafarers:** PM Modi raised the safety of Indian seafarers and the vital need to keep the Strait of Hormuz open during talks with U.S. President Donald Trump at the G7 Summit in Evian, France.
-  * **Iran-U.S. Framework Agreement:** A 14-point framework deal mediated to end hostilities outlines the release of frozen Iranian assets ($300 billion economic development plan) in exchange for nuclear compliance and unblocking maritime transit.
-  * **India-U.K. CETA:** India and the U.K. announced July 15, 2026, as the implementation date for the Comprehensive Economic and Trade Agreement (CETA) alongside the Social Security Agreement (DCC).
+  * Following an interim deal between the U.S. and Iran, the 14-point framework agreement outlines the unfreezing of Iranian assets ($300 billion economic development plan) and the restoration of shipping traffic through the **Strait of Hormuz**.
+  * The incident involving the deaths of Indian sailors in a U.S. strike highlights India's vulnerability as a major contributor to the global maritime workforce dependent on flags of convenience, testing the limits of strategic empathy in great-power partnerships.
 
 ## 🏏 Sports & Miscellaneous
-* **Highlight:** 
-  * **ICC Women's T20 World Cup:** Deepti Sharma claimed a stellar five-wicket haul against Pakistan, matching monumental bowling records; India secured a 95-run win over the Netherlands.
-  * **Hockey Milestone:** Manpreet Singh became India's most-capped hockey player during the FIH Pro League match against Germany.
+* **Highlight:** Lionel Messi equalled **Miroslav Klose’s all-time record of 16 goals** at World Cups by scoring a dazzling hat-trick for Argentina against Algeria, while India-A routed Afghanistan-A in the tri-nation series.
