@@ -1,30 +1,36 @@
 # 📰 Daily UPSC Master-Brief
 
 ## 📝 The Hindu Editorial Analysis
-* **Topic:** Health Data and Policy Action (Chandrakant Lahariya) / The RBI's Surplus Transfer (Deepanshu Mohan & Ankur Singh)
-* **Context:** Analysis of recent health surveys (NFHS-6, NSO 80th Round, NHA) and the record ₹2.87 lakh crore surplus transfer by the RBI to the Union government for FY26.
+* **Topic:** Health Data and Policy Action (Based on NFHS-6 and related surveys)
+* **Context:** The recent release of major health-linked surveys (NFHS-6, NSO 80th Round, and National Health Accounts) highlights a paradox: survey findings often highlight known problems without leading to immediate programmatic action or policy corrections.
 * **Key Takeaways:** 
-  * **Health Data:** Surveys often highlight familiar problems without triggering immediate programmatic action. There is a temporal lag in data release (e.g., NFHS-6 data collected in 2023-24 released in mid-2026), making them blunt instruments. Health surveys should be followed by State-level action notes within 30-45 days, linking findings to budgetary allocations and accountability.
-  * **RBI Fiscal Role:** The massive surplus transfer highlights the blurring lines between monetary policy and fiscal support, raising questions about central bank independence, fiscal centralisation, and fiscal federalism regarding the lack of automatic sharing with States under Article 293 constraints.
+  * **The Business of Disease:** Commercial entities often weaponize health data (such as rising obesity and diabetes) to promote weight-loss products, private diagnostics, and medicalisation without addressing underlying systemic failures.
+  * **Temporal Lag:** A significant gap between data collection (e.g., 2023-24) and public debate (mid-2026) allows governments to dismiss critical findings as "old data" influenced by past disruptions.
+  * **Need for Institutional Reforms:** Health surveys must be followed within 30-45 days by State-level action notes, integrated data platforms (combining IHIP, HMIS, and survey data), and direct linkages to budgetary allocations.
+
+* **Topic:** The Economics of Unpaid Domestic Work and Legal Recognition
+* **Context:** The Supreme Court in *Shishupal vs Surjeet* assigned an economic value to unpaid homemaker services in motor accident compensation, building on precedents like *Kirti vs Oriental Insurance*.
+* **Key Takeaways:**
+  * **Valuing Domestic Work:** The judgment tackles historical under-valuation and economic erasure of women's labour, adding a notional floor that increases periodically.
+  * **Broader Implications:** While strictly applicable to MACT cases, this judicial reasoning could influence employment disputes (e.g., 'work from home' arrangements) and societal valuation of domestic labour.
 
 ## 🏛️ Polity & Governance
-* **Current Issue:** Supreme Court intervention on UAPA bail precedent and POCSO audits in schools.
+* **Current Issue:** L-G Orders Citywide Audit of Schools for POCSO Compliance in Delhi
 * **Main Points:** 
-  * **UAPA & Prolonged Incarceration:** The SC noted that the *K.A. Najeeb* precedent (recognising prolonged incarceration as a ground for bail despite stringent UAPA curbs) applies with full force, especially as the wider interpretation was referred to a larger Bench.
-  * **POCSO Compliance:** The Delhi Lieutenant-Governor ordered a comprehensive citywide audit of schools to ensure strict compliance with POCSO Act provisions, mandating dedicated Child Protection Committees and zero-tolerance policies towards harassment.
+  * Lieutenant-Governor Taranjit Singh Sandhu ordered a comprehensive citywide audit of educational institutions to evaluate compliance with the Protection of Children from Sexual Offences (POCSO) Act.
+  * Authorities mandated dedicated **Child Protection Committees** in every school, enhanced police visibility near educational hubs, and designated July as 'Child Protection Month'.
 
 ## 🌍 Geography & Environment
-* **Current Issue:** Transboundary Water Dynamics: The Padma Barrage Project in Bangladesh.
+* **Current Issue:** Transboundary Water Dynamics and the New Padma Barrage
 * **Main Points:**
-  * Bangladesh initiated plans for the ₹39,170 crore Padma barrage project to control river flows, abate seasonal water scarcity, and store 2,900 million cubic meters of water.
-  * Concerns persist regarding the ecological impacts on the Sundarbans, reduced silt transportation, increased salinity, and friction over transboundary water management under the expiring 1996 Ganges Water Treaty.
+  * Bangladesh has signed off on the construction of the new **Padma barrage** to control the Ganga river and mitigate seasonal water scarcity, a project expected to cost heavily over seven years.
+  * The barrage highlights ongoing geopolitical and ecological debates surrounding upstream water redirection (such as India's Farakka Barrage) and the impact on the Sundarbans mangrove ecosystem and regional salinity.
 
 ## 🌐 International Relations (IR)
-* **Current Issue:** PM Modi meets US President Trump at the G7 Summit & Iran-U.S. framework deal.
+* **Current Issue:** U.S.-Iran 14-Point Framework Deal & Strait of Hormuz Stance
 * **Main Points:**
-  * PM Modi raised the safety of Indian seafarers following attacks in the Strait of Hormuz during his bilateral meeting with Donald Trump in Evian, France.
-  * A 14-point U.S.-Iran framework deal mediated via Saudi Arabia outlines the lifting of sanctions on Iranian assets in exchange for nuclear compliance and economic development plans, aiming to reopen the Strait of Hormuz to pre-war shipping volumes.
-  * India and the UK announced **July 15, 2026**, as the implementation date for the Comprehensive Economic and Trade Agreement (CETA), alongside the Social Security Agreement (DCC).
+  * A 14-point framework agreement negotiated between Washington and Tehran (to be signed in Geneva) outlines the lifting of certain sanctions, the release of frozen Iranian assets ($300 billion economic development plan), and the reopening of the Strait of Hormuz to pre-war volumes.
+  * **Implications for India:** The crisis exposed vulnerabilities for Indian maritime workers (following recent attacks on merchant sailors). Editorial analysis notes that while strategic partnerships like the Quad remain robust, major powers prioritize national strategic objectives over partner sensitivities during regional conflicts.
 
 ## 🏏 Sports & Miscellaneous
-* **Highlight:** Lionel Messi equalled Miroslav Klose's record of 16 World Cup goals by scoring a hat-trick against Algeria in the 2026 FIFA World Cup group stage, while India's Deepti Sharma grabbed a five-wicket haul against Pakistan in the Women's T20 World Cup.
+* **Highlight:** India’s stellar performances at the **Women’s T20 World Cup** in England, notably Deepti Sharma reclaiming her status as the world's highest wicket-taker in T20Is with a phenomenal five-wicket haul against Pakistan, alongside dominating victories by the Indian team.
