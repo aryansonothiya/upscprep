@@ -1,47 +1,31 @@
 # 📰 Daily UPSC Master-Brief
 
 ## 📝 The Hindu Editorial Analysis
-* **Topic:** Health Data and Policy Action (Based on NFHS-6 and related health surveys)
-* **Context:** The release of recent health-linked surveys (NFHS-6, NSO 80th Round, and National Health Accounts) highlights a paradox where survey data often repeats known problems without leading to immediate programmatic action or effective policy correction.
+* **Topic:** Health Data and Policy Action (Based on NFHS-6 and related surveys)
+* **Context:** Recent releases of health-linked surveys (NFHS-6, NSO 80th Round, and National Health Accounts) highlight a persistent paradox: survey findings often highlight familiar problems without driving immediate programmatic action.
 * **Key Takeaways:** 
-  * **Data-to-Action Lag:** There is a significant time lag between data collection and public release/academic analysis, often rendering findings outdated or reactive.
-  * **Commercialisation of Disease:** Rising non-communicable diseases (NCDs) like obesity and diabetes are frequently framed around commercial market opportunities rather than robust public health interventions.
-  * **Policy Recommendations:** Major health surveys should be promptly followed by actionable State-level notes, integration of disparate data platforms (like IHIP and HMIS), and budgetary alignment with public health realities (e.g., primary care spending).
-
-* **Topic:** The Fiscal and Institutional Role of the RBI (RBI's Record Surplus Transfer)
-* **Context:** The RBI approved a record surplus transfer of ₹2.87 lakh crore to the Union government for FY26, raising critical questions about central bank independence, fiscal centralisation, and the evolving role of monetary institutions.
-* **Key Takeaways:** 
-  * **Expansion of Central Bank Balance Sheet:** Driven by foreign exchange reserves, reserve-rebalancing, and asset allocations, the RBI's balance sheet has grown substantially, intertwining monetary policies with fiscal outcomes.
-  * **The Federal Blind Spot:** Non-tax revenues from surplus transfers directly benefit the Union government without forming part of the divisible tax pool, exacerbating fiscal federalism imbalances for States constrained by Article 293.
-  * **Institutional Distance:** Preserving operational autonomy and institutional distance becomes increasingly critical as surplus transfers scale up and fiscal pressures intensify.
+  * **Data-to-Action Gap:** Health data must be linked to timely policy decisions rather than treated as a routine ritual or weaponized as "old data."
+  * **Institutional Reforms:** Every major survey should be followed within 30-45 days by a national and State-level action note jointly prepared by governments and independent academic institutions.
+  * **Budgetary Alignment:** Findings must influence budgetary allocations (e.g., matching rising NCD rates with primary care strengthening).
 
 ## 🏛️ Polity & Governance
-* **Current Issue:** Supreme Court Judgment on Unpaid Domestic Work (Shishupal vs Surjeet)
+* **Current Issue:** L-G Orders Citywide Audit of Schools for POCSO Compliance in Delhi
 * **Main Points:** 
-  * The Supreme Court gave economic value to unpaid domestic work by a homemaker when calculating compensation under the Motor Accident Claims Tribunal (MACT).
-  * Recognizes that the economic value of a homemaker's work cannot be discounted simply because it is unpaid or performed by women, serving as a vital corrective to decades of economic erasure in legal compensation calculations.
-
-* **Current Issue:** School Audits for POCSO Compliance in Delhi
-* **Main Points:** 
-  * The Delhi Lieutenant-Governor has ordered a comprehensive citywide audit of schools to assess compliance with the Protection of Children from Sexual Offences (POCSO) Act.
-  * Mandates every school to maintain a dedicated Child Protection Committee and enforces a "zero-tolerance approach" towards harassment and molestation.
+  * Lieutenant-Governor Taranjit Singh Sandhu ordered a comprehensive citywide audit of schools to ensure strict adherence to the **Protection of Children from Sexual Offences (POCSO) Act**.
+  * Mandated every school to maintain a dedicated **Child Protection Committee** and instructed police to ensure visible presence near educational institutions with a **zero-tolerance approach** towards harassment.
 
 ## 🌍 Geography & Environment
 * **Current Issue:** Bangladesh's New Padma Barrage Project
-* **Main Points:** 
-  * Bangladesh has initiated plans to build the 2.1-km-long Padma barrage to control the Padma river (Ganga in Bangladesh) and mitigate seasonal water scarcity.
-  * Highlights ongoing transboundary water management tensions in South Asia, echoing historical ecological concerns regarding upstream barrages (such as India's Farakka Barrage) and their downstream impacts on silt deposition, groundwater recharge, and the Sundarbans ecosystem.
+* **Main Points:**
+  * Bangladesh has signed off on the new **Padma Barrage** to control the Padma river and abate seasonal water scarcity, projected to cost Tk 50,443 crore.
+  * Located downstream of the Farakka Barrage, experts warn that large barrages can alter river characters, reduce sediment flows, affect the Sundarbans mangrove ecosystem, and raise transboundary water-sharing concerns.
 
 ## 🌐 International Relations (IR)
-* **Current Issue:** U.S.-Iran Framework Deal and Strait of Hormuz Crisis
-* **Main Points:** 
-  * An interim U.S.-Iran 14-point framework deal agreed in Geneva outlines plans to lift frozen Iranian assets, create economic development relief, and restore pre-war shipping volumes in the Strait of Hormuz.
-  * Highlights strategic vulnerabilities for countries like India, which imports a fifth of the world's maritime workforce and relies heavily on Middle Eastern maritime trade routes, underscoring the limits of great-power partnerships when strategic objectives conflict.
-
-* **Current Issue:** India-UK Comprehensive Economic and Trade Agreement (CETA) Implementation Date
-* **Main Points:** 
-  * India and the UK announced July 15, 2026, as the official implementation date for CETA following resolutions over recent steel import tariff disagreements.
-  * The agreement will be accompanied by the implementation of the Double Contribution Convention (DCC) on Social Security to protect commercial interests and bilateral trade.
+* **Current Issue:** PM Modi Meets US President Trump & Iran-US Framework Deal
+* **Main Points:**
+  * Prime Minister Narendra Modi raised the safety of Indian seafarers with U.S. President Donald Trump during the G7 Summit, following the killing of Indian sailors in a U.S. strike near the Strait of Hormuz.
+  * The U.S. and Iran announced a 14-point framework deal in Geneva outlining nuclear pledges and financial relief, including the unfreezing of Iranian assets and ensuring the opening of the Strait of Hormuz.
+  * **Rubio's Remarks & Strategic Limits:** Recent statements by U.S. Secretary of State Marco Rubio highlighted the limits of strategic empathy, showing that when partner states conflict with American strategic objectives, the U.S. invariably prioritizes its own interests.
 
 ## 🏏 Sports & Miscellaneous
-* **Highlight:** Indian swimming witnessed a national record broken as Srihari Nataraj clocked 25.32 seconds to claim gold in the men's 50m backstroke at the National Aquatics Championships in Ahmedabad, while India-A secured top standing in the tri-nation cricket series net run rate following strong performances by Kumar Kushagra and Nishant Sindhu.
+* **Highlight:** **Lionel Messi** scored a dazzling hat-trick for Argentina against Algeria to equal **Miroslav Klose’s all-time record of 16 goals** at World Cups, while also becoming the first player to feature in six World Cup tournaments during his 200th international match.
