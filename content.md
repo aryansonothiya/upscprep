@@ -1,31 +1,31 @@
 # 📰 Daily UPSC Master-Brief
 
 ## 📝 The Hindu Editorial Analysis
-* **Topic:** Health Data and Policy Action (Based on NFHS-6 and related surveys)
-* **Context:** Recent releases of health-linked surveys (NFHS-6, NSO 80th Round, and National Health Accounts) highlight a persistent paradox: survey findings often highlight familiar problems without driving immediate programmatic action.
+* **Topic:** Health Data and Policy Action (Based on NFHS-6 and related health surveys)
+* **Context:** The release of recent health-linked surveys (NFHS-6, NSO 80th Round, and National Health Accounts Estimates) highlights persistent public health challenges in India.
 * **Key Takeaways:** 
-  * **Data-to-Action Gap:** Health data must be linked to timely policy decisions rather than treated as a routine ritual or weaponized as "old data."
-  * **Institutional Reforms:** Every major survey should be followed within 30-45 days by a national and State-level action note jointly prepared by governments and independent academic institutions.
-  * **Budgetary Alignment:** Findings must influence budgetary allocations (e.g., matching rising NCD rates with primary care strengthening).
+  * **Data to Action Lag:** Health survey findings often suffer from temporal gaps and fail to trigger immediate programmatic policy corrections, functioning more like familiar reminders than actionable metrics.
+  * **Commercialisation of Disease:** Rising NCDs and obesity are frequently co-opted as market opportunities for private players rather than driving robust public health interventions.
+  * **Institutional Integration:** There is an urgent need to integrate primary data sources (HMIS, IHIP, and survey data) and institute State-level working reviews to tie findings to budgetary and structural reforms.
 
 ## 🏛️ Polity & Governance
-* **Current Issue:** L-G Orders Citywide Audit of Schools for POCSO Compliance in Delhi
+* **Current Issue:** Supreme Court intervention on UAPA bail provisions (K.A. Najeeb precedent) and School POCSO compliance audits.
 * **Main Points:** 
-  * Lieutenant-Governor Taranjit Singh Sandhu ordered a comprehensive citywide audit of schools to ensure strict adherence to the **Protection of Children from Sexual Offences (POCSO) Act**.
-  * Mandated every school to maintain a dedicated **Child Protection Committee** and instructed police to ensure visible presence near educational institutions with a **zero-tolerance approach** towards harassment.
+  * The SC noted that prolonged incarceration and delays in trial justify granting bail under anti-terror laws (UAPA) despite statutory curbs, applying the *K.A. Najeeb* precedent with full force.
+  * Delhi L-G ordered a citywide audit of schools to ensure strict compliance with POCSO Act provisions, mandating dedicated Child Protection Committees and a zero-tolerance approach toward harassment.
 
 ## 🌍 Geography & Environment
-* **Current Issue:** Bangladesh's New Padma Barrage Project
+* **Current Issue:** Transboundary Water Management & Padma Barrage
 * **Main Points:**
-  * Bangladesh has signed off on the new **Padma Barrage** to control the Padma river and abate seasonal water scarcity, projected to cost Tk 50,443 crore.
-  * Located downstream of the Farakka Barrage, experts warn that large barrages can alter river characters, reduce sediment flows, affect the Sundarbans mangrove ecosystem, and raise transboundary water-sharing concerns.
+  * Bangladesh's decision to build the Padma barrage aims to manage seasonal water scarcity and control the Ganga river flow, though it raises critical ecological and transboundary questions regarding downstream impacts in the Sundarbans and sediment flow.
+  * Persistent water scarcity and overexploitation of groundwater in metropolitan areas highlight the urgent necessity for comprehensive urban water security strategies combining rainwater harvesting, aquifer conservation, and infrastructure modernization.
 
 ## 🌐 International Relations (IR)
-* **Current Issue:** PM Modi Meets US President Trump & Iran-US Framework Deal
+* **Current Issue:** Modi-Trump G7 Meeting, India-Russia Logistics Agreement (RELOS), and US-Iran Framework Deal
 * **Main Points:**
-  * Prime Minister Narendra Modi raised the safety of Indian seafarers with U.S. President Donald Trump during the G7 Summit, following the killing of Indian sailors in a U.S. strike near the Strait of Hormuz.
-  * The U.S. and Iran announced a 14-point framework deal in Geneva outlining nuclear pledges and financial relief, including the unfreezing of Iranian assets and ensuring the opening of the Strait of Hormuz.
-  * **Rubio's Remarks & Strategic Limits:** Recent statements by U.S. Secretary of State Marco Rubio highlighted the limits of strategic empathy, showing that when partner states conflict with American strategic objectives, the U.S. invariably prioritizes its own interests.
+  * PM Modi raised the critical issue of Indian seafarers' safety with U.S. President Donald Trump during the G7 Summit following attacks in the Strait of Hormuz, emphasizing the importance of keeping maritime trade routes open.
+  * The recently operationalized India-Russia Logistics Support Agreement (RELOS) facilitates reciprocal use of military facilities for port calls and joint exercises without establishing permanent foreign basing arrangements.
+  * A 14-point framework deal between the U.S. and Iran outlines the lifting of sanctions on frozen Iranian assets and the resumption of commercial shipping in exchange for nuclear compliance and non-production pledges.
 
 ## 🏏 Sports & Miscellaneous
-* **Highlight:** **Lionel Messi** scored a dazzling hat-trick for Argentina against Algeria to equal **Miroslav Klose’s all-time record of 16 goals** at World Cups, while also becoming the first player to feature in six World Cup tournaments during his 200th international match.
+* **Highlight:** India's strong performance across international platforms, including Deepti Sharma's record-breaking five-wicket haul in the Women's T20 World Cup matching top-tier all-rounder milestones, and India-A's dominant run in the tri-series at Dambulla.
