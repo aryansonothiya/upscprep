@@ -2,38 +2,36 @@
 
 ## 📝 The Hindu Editorial Analysis
 * **Topic:** Health Data and Policy Action (Based on NFHS-6 and related surveys)
-* **Context:** The release of recent health-linked surveys (NFHS-6, NSO 80th Round, and National Health Accounts) highlights persistent structural health challenges without driving immediate policy reforms.
-* **Key Takeaways:** 
-  * Health data often highlights familiar problems (rising obesity, NCDs) without triggering aggressive, timely programmatic interventions.
-  * A major lacuna is the temporal lag between data collection and public debate, rendering findings outdated.
-  * **Recommendations for Governance:** Mandate a 30-to-45-day action note post-survey release, integrate fragmented data platforms (HMIS, IHIP), and ensure budgetary allocations directly mirror epidemiological findings.
+* **Context:** The recent release of major health-linked surveys (NFHS-6, NSO 80th Round, and National Health Accounts) highlights a persistent disconnect between data publication and timely, actionable policy interventions in India.
+* **Key Takeaways:** * **Temporal Lags:** A significant time gap between data collection and public release (often 3 to 5 years) turns data into an outdated historical record rather than a policy compass.
+  * **Commercialisation vs. Public Health:** Rising non-communicable diseases (NCDs) like obesity and diabetes are often co-opted as market opportunities for wellness products rather than triggering systemic public health interventions.
+  * **Actionable Reforms:** Surveys must be followed within 30-45 days by State-level action notes detailing responsibilities, accountability structures, and budgetary allocations to make data functionally useful.
 
 ---
 
 ## 🏛️ Polity & Governance
-* **Current Issue:** Supreme Court’s Observations on Unpaid Domestic Work and Judicial Precedents (UAPA and Bail)
-* **Main Points:** 
-  * In *Shishupal vs Surjeet*, the Supreme Court assigned an economic value to a homemaker’s services in Motor Accident Claims Tribunal (MACT) calculations, correcting decades of systemic economic erasure of women's domestic labour.
-  * In another bench ruling involving the UAPA, the Supreme Court emphasized that prolonged incarceration and trial delays can justify the grant of bail under the *K.A. Najeeb* precedent, bypassing stringent anti-terror statutory curbs.
+* **Current Issue:** Supreme Court Ruling on Unpaid Domestic Labour (Shishupal vs Surjeet)
+* **Main Points:** * **Economic Valuation of Homemakers:** The Supreme Court recognized the immense economic value of a homemaker’s service, holding that it cannot be discounted merely because it is unpaid or performed by women.
+  * **MACT Compensation:** The judgment acts as a vital corrective to decades of economic erasure by setting a notional floor for homemakers' economic contribution in Motor Accident Claims Tribunal (MACT) calculations, which must be hiked periodically.
+  * **Broader Ripple Effects:** This judicial reasoning strengthens maintenance claims under personal laws (like the Hindu Marriage Act) and bridges the gap in recognising rural and domestic women's labour.
 
 ---
 
 ## 🌍 Geography & Environment
-* **Current Issue:** Bangladesh's New Padma Barrage Project & Water Security Concerns
-* **Main Points:**
-  * Bangladesh has initiated plans to construct the 2.1-km-long **Padma barrage** to control the Padma river and mitigate seasonal water scarcity, impacting transboundary river dynamics under the 1996 Ganges Water Treaty.
-  * Large barrages alter river morphology, reduce silt deposition essential for deltaic ecosystems like the **Sundarbans**, and pose significant environmental and livelihood challenges downstream.
+* **Current Issue:** Bangladesh's New Padma Barrage Project and Regional Water Dynamics
+* **Main Points:** * **Project Scope:** Bangladesh has signed off on the 2.1-km-long Padma barrage project to control the Ganga river, store water, and mitigate seasonal water scarcity, estimated to cost Tk 50,443 crore.
+  * **Farakka Barrage Context:** The project sits downstream of India’s Farakka barrage, which has historically been blamed by Dhaka for reduced dry-season flows, sedimentation, and ecological degradation in the Sundarbans.
+  * **Ecological Concerns:** Experts caution that large barrages alter river morphology, reduce groundwater recharge, and create cross-border water-sharing friction, highlighting the need for sustainable small-scale watershed management.
 
 ---
 
 ## 🌐 International Relations (IR)
-* **Current Issue:** India-U.S. Relations, West Asia Tensions, and the Iran-U.S. Framework Deal
-* **Main Points:**
-  * Prime Minister Narendra Modi raised the safety of Indian seafarers with U.S. President Donald Trump at the G7 Summit following the killing of Indian sailors in a U.S. strike near the Strait of Hormuz.
-  * A 14-point framework deal between the U.S. and Iran was outlined, involving the unfreezing of Iranian assets and commitments to maintain regional stability and keep maritime shipping lanes open.
-  * **India-U.K. Trade Deal:** India and the U.K. announced **July 15** as the implementation date for the Comprehensive Economic and Trade Agreement (CETA) following the resolution of steel tariff disputes.
+* **Current Issue:** PM Modi's G7 Meeting and US-Iran Framework Developments
+* **Main Points:** * **Seafarers' Safety:** Prime Minister Narendra Modi raised the safety of Indian seafarers with U.S. President Donald Trump on the sidelines of the G7 Summit in Evian, France, following the killing of Indian sailors in a U.S. strike near the Strait of Hormuz.
+  * **Strait of Hormuz:** Both leaders emphasised that keeping the Strait of Hormuz open is vital for the global economy, amidst evolving U.S.-Iran interim agreements.
+  * **India-U.K. Trade Deal:** India and the UK announced **July 15** as the implementation date for the Comprehensive Economic and Trade Agreement (CETA), following resolution of steel import duty and quota differences.
 
 ---
 
 ## 🏏 Sports & Miscellaneous
-* **Highlight:** Lionel Messi equaled Miroslav Klose’s all-time record of **16 goals at World Cups** by scoring a dazzling hat-trick against Algeria, while also becoming the first player to feature in six World Cup tournaments.
+* **Highlight:** Lionel Messi scored a dazzling hat-trick for Argentina against Algeria in the FIFA World Cup, tying Miroslav Klose’s all-time record of 16 goals at World Cups, while also becoming the first player to feature in six World Cup tournaments.
